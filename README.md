@@ -8,7 +8,7 @@ I'm based in San Francisco and speak English and Spanish.
 
 | Project | What it is | Built with |
 |---|---|---|
-| [Illicit Bitcoin transactions](https://github.com/pepalacios1/207-Project-Bitcoin-Transactions) | Flags illicit transactions in the Elliptic dataset. I built the preprocessing pipeline and the XGBoost model with engineered features. | Python, scikit-learn, XGBoost |
+| [Illicit Bitcoin transactions](https://github.com/pepalacios/uc-berkeley-pepalacios1/blob/main/bitcoin-transactions.md) | Flags illicit transactions in the Elliptic dataset. I built the preprocessing pipeline and the XGBoost model with engineered features. | Python, scikit-learn, XGBoost |
 | [AI job market analysis](https://github.com/pepalacios/uc-berkeley-pepalacios1/blob/main/ai-job-market-eda.md) | What separates high- and low-paying AI jobs in the US. I covered education and industry. | Python, pandas, seaborn |
 | [GatorMedia](https://github.com/pepalacios/project-writeups/blob/main/gatormedia.md) | A media-sharing web app for SF State students and faculty, built by a team of six. | React, Node.js, Express, MySQL |
 | [File system in C](https://github.com/pepalacios/project-writeups/blob/main/file-system.md) | A small file system with its own volume format, free-space bitmap and shell. | C, Linux |
